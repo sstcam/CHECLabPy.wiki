@@ -1,7 +1,8 @@
-# CHECLabPy wiki
+* CHECLabPy wiki
 
-## Instructions
+** Instructions
 
 [[Prerequisite Installation]]
+
 [[CHECPyLab Installation]]
 
